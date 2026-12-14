@@ -193,6 +193,7 @@ exclude:
   - package-lock.json
   - purgecss.config.js
   - README.md
+  - requirements.txt # needed by the deploy workflow's pip cache, not by the site
   - vendor
 keep_files:
   - CNAME
