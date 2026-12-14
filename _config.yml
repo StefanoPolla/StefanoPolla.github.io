@@ -371,7 +371,8 @@ external_links:
   enabled: true
   rel: external nofollow noopener
   target: _blank
-  exclude:
+  exclude: # anchored regexes matched against the full href
+    - 'https?://([a-z0-9-]+\.)?qctip\.com(/.*)?' # QCTiP conference sites: keep follow-able
 
 # -----------------------------------------------------------------------------
 # Responsive WebP Images
