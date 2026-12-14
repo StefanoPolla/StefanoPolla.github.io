@@ -145,8 +145,6 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 collections:
-  books:
-    output: true
   news:
     defaults:
       layout: post
@@ -174,55 +172,27 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
-  # exclude blog
-  - _posts/
-  - _pages/blog.md
+  # theme parts not in use (their content was removed)
   - _includes/last_posts.liquid
   - _includes/related_posts.liquid
   - _layouts/archive.liquid
   - _plugins/external_posts.rb
-
-  # exclude news
-  - _news/
   - _includes/news.liquid
 
-  # exclude projects
-  - _projects/
-  - _pages/projects.md
-
-  # exclude teaching
-  - _pages/teaching.md
-
-  # exclude people
-  - _pages/profiles.md
-  - _pages/about_einstein.md
-
-  # exclude dropdown and bookshelf
-  - _pages/dropdown.md
-  - _pages/books.md
-
-  # exclude CV
+  # CV page: hidden for now (data in _data/cv.yml)
   - _pages/cv.md
 
-
   - bin/
-  - CONTRIBUTING.md
-  - CUSTOMIZE.md
   - Dockerfile
   - docker-compose.yml
   - docker-compose-slim.yml
-  - FAQ.md
   - Gemfile
   - Gemfile.lock
-  - INSTALL.md
   - LICENSE
-  - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
   - purgecss.config.js
   - README.md
-  - readme_preview/
   - vendor
 keep_files:
   - CNAME
@@ -285,8 +255,6 @@ jekyll-archives:
       year: "/blog/:year/"
       tags: "/blog/:type/:name/"
       categories: "/blog/:type/:name/"
-  books:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
 
 display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
 display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
@@ -658,9 +626,7 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+jekyll_get_json: [] # e.g. - {data: resume, json: assets/json/resume.json}; a resume overrides _data/cv.yml on the CV page
 
 jsonresume:
   - basics
