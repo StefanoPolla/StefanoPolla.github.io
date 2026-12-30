@@ -1,4 +1,4 @@
---- 
+---
 layout: page
 title: Google scholar redirect
 permalink: /scholar/

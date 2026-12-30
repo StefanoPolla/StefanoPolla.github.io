@@ -1,4 +1,4 @@
---- 
+---
 layout: page
 title: arXiv query redirect
 permalink: /arxiv/

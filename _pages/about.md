@@ -41,6 +41,7 @@ Leading member of the Quantum computing for Quantum Chemistry (QC$^2$) collabora
 
 Coordinator of a consortium researching Quantum Software for Drug Design (QSDD) in the context of [QDNL Forward Challenge for Life Science and Health](https://quantumdelta.nl/quantum-forward-challenge).
 
+<!-- prettier-ignore -->
 Local organiser of [Quantum Computing Theory in Practice (QCTiP 2027)](https://2027.qctip.com/){:target="_blank"}, Stadsgehoorzaal Leiden, 12–14 April 2027.
 
 ---
